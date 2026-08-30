@@ -139,6 +139,21 @@ Além disso, este projeto surgiu de uma ideia minha enquanto eu comia strogonoff
 
 Lembre-se: Apenas entretenimiento 
 
-(Eu não quis colocar o .config do SM64 ROM Manager pq esse projeto uma vez foi pessoal e se quiser a configuração para modding peça para mim no e-mail)
-
 Link do Internet Archive: https://archive.org/details/super-spamario-64
+
+🔧 Configuração para modding
+
+O arquivo "Super Spamario 64.config", utilizado no SM64 ROM Manager, não está incluído publicamente neste repositório porque este projeto originalmente era pessoal.
+
+Se você quiser utilizar essa configuração para modding, entre em contato comigo antes para solicitar autorização.
+
+📧 E-mail: peixe66464@gmail.com
+
+Após a autorização, posso:
+
+- 📦 Enviar o arquivo "Super Spamario 64.config" diretamente; ou
+- 🔗 Fornecer um link para download no MediaFire.
+
+A disponibilização do arquivo fica sujeita à minha autorização.
+
+«⚠️ Observação: o arquivo de configuração poderá ser disponibilizado mediante autorização, caso eu ainda tenha o arquivo salvo. 💀»
